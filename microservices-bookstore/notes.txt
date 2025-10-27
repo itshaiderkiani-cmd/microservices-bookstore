@@ -1,0 +1,9 @@
+Assumptions:
+- Simple authentication without JWT or sessions (for assignment simplicity).
+- MySQL root user used with password 'example' in docker-compose.
+- No production-grade secrets management.
+
+Limitations:
+- No email/password reset flow implemented.
+- No API gateway or service discovery included.
+- Minimal validation and no rate-limiting.
